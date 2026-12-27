@@ -12,10 +12,10 @@ import '../core/weapons.dart';
 /// stick figures and crates are procedural doodles.
 
 const Color kInk = Color(0xFF12100E);
-const Color kRock = Color(0xFF3B3630);
-const Color kRockDark = Color(0xFF2A2622);
+const Color kRock = Color(0xFF4A4238);
+const Color kRockDark = Color(0xFF3A342C);
 const Color kRockLight = Color(0xFF4A443C);
-const Color kMoss = Color(0xFF3E5B39);
+const Color kMoss = Color(0xFF47543C);
 const Color kBoneTint = Color(0xFFC9C0A6);
 const Color kBackdrop = Color(0xFF14120F);
 
@@ -48,6 +48,18 @@ Future<ui.Image> renderLevelImage(Level level) async {
         [const Color(0x14FFFFFF), const Color(0x00000000)],
       ),
   );
+
+  // Faint grit across the open cave: without it the halls read as pure void.
+  for (var i = 0; i < 5200; i++) {
+    final gx = _hash01(i, 7, 3) * w;
+    final gy = _hash01(i, 11, 5) * h;
+    if (level.isSolidAt(gx, gy)) continue;
+    canvas.drawCircle(
+      Offset(gx, gy),
+      0.8 + _hash01(i, 13, 9) * 1.6,
+      Paint()..color = const Color(0x14E8DFC8),
+    );
+  }
 
   final fill = Paint()..style = PaintingStyle.fill;
   final stroke = Paint()
@@ -96,6 +108,16 @@ Future<ui.Image> renderLevelImage(Level level) async {
           path.lineTo(rect.right, rect.bottom);
         }
         canvas.drawPath(path, stroke);
+      }
+      // Lit top face, so ledges read as ledges.
+      if (openAbove) {
+        canvas.drawLine(
+          Offset(rect.left + 1, rect.top + 1.5),
+          Offset(rect.right - 1, rect.top + 1.5),
+          Paint()
+            ..strokeWidth = 2.6
+            ..color = const Color(0xFF6E6454),
+        );
       }
 
       // Brick seams and the odd doodle detail.

@@ -49,8 +49,8 @@ const double kFuelMax = 100;
 const double kFuelDrain = 40;
 const double kFuelRegenGround = 40;
 const double kFuelRegenAir = 8;
-const double kPlayerHalfW = 9;
-const double kPlayerHalfH = 17;
+const double kPlayerHalfW = 10;
+const double kPlayerHalfH = 20;
 
 /// Position, velocity and fuel for one character. The host simulation owns
 /// one of these per player; a client owns one for local prediction.

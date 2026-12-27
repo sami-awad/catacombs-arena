@@ -81,7 +81,7 @@ class ArenaRenderer extends PositionComponent {
   void onGameResize(Vector2 size) {
     super.onGameResize(size);
     this.size = size;
-    _zoom = (size.y / 640).clamp(0.42, 1.0);
+    _zoom = (size.y / 460).clamp(0.55, 1.3);
   }
 
   void syncFrame(double dt) {
