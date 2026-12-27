@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flame/game.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../audio/app_audio.dart';
 import '../core/server.dart';
 import '../core/session.dart';
 import '../game/arena_game.dart';
@@ -28,7 +29,11 @@ class _GamePageState extends State<GamePage> {
   @override
   void initState() {
     super.initState();
-    _game = ArenaGame(session: widget.session, controls: _controls);
+    _game = ArenaGame(
+      session: widget.session,
+      controls: _controls,
+      sound: appAudio,
+    );
     _uiTimer = Timer.periodic(const Duration(milliseconds: 150), (_) {
       if (mounted) setState(() {});
     });
@@ -95,6 +100,30 @@ class _GamePageState extends State<GamePage> {
               child: IgnorePointer(child: HudStatus(session: widget.session)),
             ),
             Positioned.fill(child: StickPad(state: _controls)),
+            Positioned(
+              right: 6,
+              top: 84,
+              child: GestureDetector(
+                onTap: () {
+                  appAudio.uiTap();
+                  setState(() => appAudio.setMuted(!appAudio.muted));
+                },
+                child: Container(
+                  width: 34,
+                  height: 34,
+                  decoration: BoxDecoration(
+                    color: kPanel,
+                    shape: BoxShape.circle,
+                    border: Border.all(color: kPanelEdge),
+                  ),
+                  child: Icon(
+                    appAudio.muted ? Icons.volume_off : Icons.volume_up,
+                    color: appAudio.muted ? kBlood : kSand,
+                    size: 18,
+                  ),
+                ),
+              ),
+            ),
             Positioned(
               right: 6,
               top: 44,

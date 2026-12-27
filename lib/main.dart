@@ -1,6 +1,9 @@
+import 'dart:async';
+
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'audio/app_audio.dart';
 import 'ui/theme.dart';
 import 'ui/home_page.dart';
 
@@ -11,6 +14,7 @@ void main() {
     DeviceOrientation.landscapeRight,
   ]);
   SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+  unawaited(appAudio.load());
   runApp(const ArenaApp());
 }
 

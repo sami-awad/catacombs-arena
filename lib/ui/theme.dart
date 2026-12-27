@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../audio/app_audio.dart';
+
 export '../game/art.dart' show kBackdrop;
 
 const Color kSand = Color(0xFFE8DFC8);
@@ -29,7 +31,12 @@ class ArenaButton extends StatelessWidget {
     return Opacity(
       opacity: enabled ? 1 : 0.45,
       child: GestureDetector(
-        onTap: onTap,
+        onTap: onTap == null
+            ? null
+            : () {
+                appAudio.uiTap();
+                onTap!();
+              },
         child: Container(
           padding: EdgeInsets.symmetric(
             horizontal: big ? 26 : 18,
@@ -111,7 +118,10 @@ class Chip2 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
-      onTap: onTap,
+      onTap: () {
+        appAudio.uiToggle();
+        onTap();
+      },
       child: Container(
         margin: const EdgeInsets.only(right: 6, bottom: 6),
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),

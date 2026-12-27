@@ -178,6 +178,7 @@ class PlayerSnap {
   bool jetting = false;
   bool firing = false;
   bool reloading = false;
+  bool onGround = false;
   WeaponId weapon = WeaponId.pistol;
   int ammo = 0;
   int score = 0;
@@ -309,6 +310,7 @@ Uint8List encodeSnapshot(ArenaSim sim, int sinceEventId) {
     if (p.jetting) flags |= 2;
     if (p.firing) flags |= 4;
     if (p.reloading) flags |= 8;
+    if (p.motion.onGround) flags |= 16;
     w.u8(flags);
     w.u8(p.weapon.index);
     w.u8(p.mag.clamp(0, 255));
@@ -407,6 +409,7 @@ Snapshot decodeSnapshot(ByteReader r) {
     p.jetting = flags & 2 != 0;
     p.firing = flags & 4 != 0;
     p.reloading = flags & 8 != 0;
+    p.onGround = flags & 16 != 0;
     p.weapon = WeaponId.values[r.u8() % WeaponId.values.length];
     p.ammo = r.u8();
     p.score = r.u8();

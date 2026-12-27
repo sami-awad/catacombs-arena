@@ -23,6 +23,7 @@ class ViewPlayer {
   bool jetting;
   bool firing;
   bool reloading;
+  bool onGround;
   WeaponId weapon;
   int ammo;
   int score;
@@ -41,6 +42,7 @@ class ViewPlayer {
     required this.jetting,
     required this.firing,
     required this.reloading,
+    required this.onGround,
     required this.weapon,
     required this.ammo,
     required this.score,
@@ -144,6 +146,7 @@ class HostSession implements MatchSession {
         jetting: p.jetting,
         firing: p.firing,
         reloading: p.reloading,
+        onGround: p.motion.onGround,
         weapon: p.weapon,
         ammo: p.mag,
         score: p.score,
@@ -304,6 +307,7 @@ class ClientSession implements MatchSession {
         jetting: p1.jetting,
         firing: p1.firing,
         reloading: p1.reloading,
+        onGround: p1.onGround,
         weapon: p1.weapon,
         ammo: p1.ammo,
         score: p1.score,

@@ -5,7 +5,7 @@ import 'physics.dart';
 import 'vec.dart';
 import 'weapons.dart';
 
-enum GameEventType { shot, hit, explosion, death, pickup, respawn }
+enum GameEventType { shot, hit, explosion, death, pickup, respawn, impact, meleeHit }
 
 class GameEvent {
   final int id;
@@ -355,6 +355,7 @@ class ArenaSim {
       if (dot < 0.35) continue;
       _damage(other, spec.damage, p.id);
       _emit(GameEventType.hit, other.pos, other.id, p.id);
+      _emit(GameEventType.meleeHit, other.pos, other.id, p.id);
     }
   }
 
@@ -376,7 +377,11 @@ class ArenaSim {
         pr.pos.x += pr.vel.x * sdt;
         pr.pos.y += pr.vel.y * sdt;
         if (level.isSolidAt(pr.pos.x, pr.pos.y)) {
-          if (pr.isRocket) _explode(pr, pr.pos);
+          if (pr.isRocket) {
+            _explode(pr, pr.pos);
+          } else {
+            _emit(GameEventType.impact, pr.pos, pr.ownerId, 0);
+          }
           dead.add(pr);
           removed = true;
           break;

@@ -11,6 +11,8 @@ dependencies:
     sdk: flutter
   material_ui: ^1.14.0
   flame: ^1.38.2
+  flame_audio: ^2.12.2
+  audioplayers: ^6.8.1
   qr_flutter: ^4.1.0
   mobile_scanner: ^7.5.1
 
@@ -21,3 +23,5 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/audio/

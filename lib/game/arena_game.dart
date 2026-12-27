@@ -9,6 +9,7 @@ import '../core/physics.dart';
 import '../core/session.dart';
 import '../core/sim.dart';
 import '../core/vec.dart';
+import '../audio/sound_engine.dart';
 import 'art.dart';
 import 'control_state.dart';
 
@@ -17,11 +18,12 @@ import 'control_state.dart';
 class ArenaGame extends FlameGame {
   final MatchSession session;
   final ControlState controls;
+  final SoundEngine? sound;
   late ArenaRenderer renderer;
   final ValueNotifier<int> hudTick = ValueNotifier<int>(0);
   int _hudCounter = 0;
 
-  ArenaGame({required this.session, required this.controls});
+  ArenaGame({required this.session, required this.controls, this.sound});
 
   @override
   Color backgroundColor() => kBackdrop;
@@ -50,6 +52,30 @@ class ArenaGame extends FlameGame {
       ..jump = controls.jump;
     session.setInput(input);
     session.update(dt);
+    final frame = session.frame;
+    final local = frame.localPlayer;
+    final engine = sound;
+    if (engine != null) {
+      engine.update(dt);
+      engine.frameEvents(
+        frame.events,
+        myId: session.myId,
+        listener: local?.pos ?? Vec2.zero(),
+      );
+      engine.jetpack(active: local != null && local.jetting && local.fuel > 0.5);
+      if (local != null) {
+        engine.footsteps(
+          dt,
+          moving: controls.moveX.abs() > 0.12,
+          onGround: local.onGround,
+          alive: local.alive,
+        );
+      }
+      engine.roundState(
+        ended: frame.ended,
+        matchRunning: frame.timeLeft > 0 && !frame.ended,
+      );
+    }
     renderer.syncFrame(dt);
     _hudCounter++;
     if (_hudCounter % 3 == 0) hudTick.value++;
@@ -107,6 +133,12 @@ class ArenaRenderer extends PositionComponent {
           break;
         case GameEventType.pickup:
           _burst(p, 4, const Color(0xFFE8F1E2), 70);
+          break;
+        case GameEventType.impact:
+          _burst(p, 2, const Color(0xFFB9AE93), 70);
+          break;
+        case GameEventType.meleeHit:
+          _burst(p, 4, const Color(0xFFE2574C), 90);
           break;
         case GameEventType.shot:
         case GameEventType.respawn:
