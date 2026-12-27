@@ -1,7 +1,7 @@
 job status: success
-commit: 36a7d5bf25dd19855ec990c797b867d1be131335
-run: https://github.com/sami-awad/catacombs-arena/actions/runs/52093918263
-time: 2026-12-27T10:25:13Z
-release: https://github.com/sami-awad/catacombs-arena/releases/tag/build-3
--rw-r--r-- 1 runner runner 20088030 Dec 27 10:24 staged/Catacombs-Arena-arm32.apk
--rw-r--r-- 1 runner runner 24103536 Dec 27 10:24 staged/Catacombs-Arena-arm64.apk
+commit: 13f608ebd960e33a42b534efd90e5f21b7b53e0d
+run: https://github.com/sami-awad/catacombs-arena/actions/runs/52093948764
+time: 2026-12-27T10:30:10Z
+release: https://github.com/sami-awad/catacombs-arena/releases/tag/build-4
+-rw-r--r-- 1 runner runner 20088030 Dec 27 10:30 staged/Catacombs-Arena-arm32.apk
+-rw-r--r-- 1 runner runner 24103536 Dec 27 10:30 staged/Catacombs-Arena-arm64.apk

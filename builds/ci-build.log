@@ -26,30 +26,33 @@ Analyzing catacombs-arena...
 
 warning • Unused import: 'package:catacombs_arena/core/sim.dart'. Try removing the import directive • test/render_preview_test.dart:6:8 • unused_import
 
-1 issue found. (ran in 8.1s)
-  dart:async                            Zone.registerUnaryCallback
-  test/render_preview_test.dart 18:24   main.<fn>
-  
-00:00 +0 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+1 issue found. (ran in 9.7s)
+00:00 +0: loading /home/runner/work/catacombs-arena/catacombs-arena/test/render_preview_test.dart
+00:00 +0: /home/runner/work/catacombs-arena/catacombs-arena/test/render_preview_test.dart: render preview images
+wrote /tmp/preview-map.png (532055 bytes)
+00:00 +0: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
 conns=11 players=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] welcomes=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] errors=[null, null, null, null, null, null, null, null, null, null, null]
-00:01 +1 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +2 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +3 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +4 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +5 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +6 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +7 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +8 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +9 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +10 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +11 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +12 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +13 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +14 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +15 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
-00:01 +15 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/sim_test.dart: twelve players 12-player simulation holds its tick budget and snapshot size
-12p: 63 us/tick, snapshot 532 B, projectiles 1
-00:01 +16 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +0: /home/runner/work/catacombs-arena/catacombs-arena/test/render_preview_test.dart: render preview images
+wrote /tmp/preview-game.png (267474 bytes)
+00:00 +1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +2: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +3: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +4: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +5: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +6: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +7: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +8: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +9: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +10: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +11: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +12: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +13: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +14: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +15: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +16: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:01 +16: /home/runner/work/catacombs-arena/catacombs-arena/test/sim_test.dart: twelve players 12-player simulation holds its tick budget and snapshot size
+12p: 88 us/tick, snapshot 532 B, projectiles 1
+00:01 +17: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
 client 0: 16 snapshots, 2.8 KB/s in, rtt 0ms, tick 134
 client 1: 16 snapshots, 2.8 KB/s in, rtt 0ms, tick 134
 client 2: 16 snapshots, 2.8 KB/s in, rtt 0ms, tick 134
@@ -61,12 +64,9 @@ client 7: 16 snapshots, 2.8 KB/s in, rtt 0ms, tick 134
 client 8: 16 snapshots, 2.8 KB/s in, rtt 0ms, tick 134
 client 9: 16 snapshots, 2.8 KB/s in, rtt 0ms, tick 134
 client 10: 16 snapshots, 2.8 KB/s in, rtt 0ms, tick 134
-00:06 +17 -1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: a full 12-player match with bots produces kills and ends on the clock
+00:05 +18: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: a full 12-player match with bots produces kills and ends on the clock
 bot match: tick=243 shots=31 deaths=1 kills=1 winner=107
-00:14 +18 -1: Some tests failed.
-
-Failing tests:
-  /home/runner/work/catacombs-arena/catacombs-arena/test/render_preview_test.dart: render preview images
+00:13 +19: All tests passed!
 [==============                         ] 37% Unzipping... android-ndk-r28c/tool
 [===============                        ] 38% Unzipping... android-ndk-r28c/tool
 [===============                        ] 39% Unzipping... android-ndk-r28c/tool
@@ -103,13 +103,13 @@ Failing tests:
 [=======================================] 100% Unzipping... android-ndk-r28c/CHA
 
 Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 1256 bytes (99.9% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
-Caught exception: Already watching path: /home/runner/work/catacombs-arena/catacombs-arena/android
-Running Gradle task 'assembleRelease'...                          219.5s
+Caught exception: Already watching path: /opt/hostedtoolcache/flutter/stable-3.50.4-x64/flutter/packages/flutter_tools/gradle
+Running Gradle task 'assembleRelease'...                           69.3s
 ✓ Built build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk (20.1MB)
 ✓ Built build/app/outputs/flutter-apk/app-arm64-v8a-release.apk (24.1MB)
 total 43M
--rw-r--r-- 1 runner runner 20M Dec 27 10:24 Catacombs-Arena-arm32.apk
--rw-r--r-- 1 runner runner 23M Dec 27 10:24 Catacombs-Arena-arm64.apk
+-rw-r--r-- 1 runner runner 20M Dec 27 10:30 Catacombs-Arena-arm32.apk
+-rw-r--r-- 1 runner runner 23M Dec 27 10:30 Catacombs-Arena-arm64.apk
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       145G   51G   94G  35% /
 package: name='com.sami.catacombs_arena' versionCode='2001' versionName='0.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
