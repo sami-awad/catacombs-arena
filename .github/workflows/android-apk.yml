@@ -156,14 +156,11 @@ jobs:
           set -uo pipefail
           ls -l staged/*.apk || exit 0
           TAG="build-${{ github.run_number }}"
+          NOTES="Local-network arena shooter prototype, built from ${{ github.sha }}. Install Catacombs-Arena-arm64.apk (most phones) or Catacombs-Arena-arm32.apk (older 32-bit phones), open it, allow installing from this source. To play: everyone on the same Wi-Fi, one phone taps Host, the others tap Join and scan the QR or type the address. Bots let you test alone. Signed with the debug key."
           gh release create "$TAG" staged/*.apk \
             --repo "${{ github.repository }}" \
             --title "Catacombs Arena build ${{ github.run_number }}" \
-            --notes "Local-network arena shooter prototype, built from ${{ github.sha }}.
-
-Install on Android: download Catacombs-Arena-arm64.apk (most phones) or Catacombs-Arena-arm32.apk (older 32-bit phones) and open it. Android will ask you to allow installing from this source.
-
-To play: everyone on the same Wi-Fi. One phone taps Host, the others tap Join and scan the QR or type the address the host shows. Bots are available if you want to test alone. Signed with the debug key." \
+            --notes "$NOTES" \
             && echo "https://github.com/${{ github.repository }}/releases/tag/$TAG" > /tmp/release-url.txt
           cat /tmp/release-url.txt 2>/dev/null || true
 
