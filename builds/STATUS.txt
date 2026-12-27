@@ -1,0 +1,6 @@
+job status: failure
+commit: 55ea9c30435c9c32abd13fc19c84cfcec2ee438a
+run: https://github.com/sami-awad/catacombs-arena/actions/runs/52092969794
+time: 2026-12-27T10:16:10Z
+release: none
+no APK produced

@@ -1,0 +1,101 @@
+sdkmanager: /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager
+Loading package information...                                                  Loading local repository...                                                     [                                       ] 3% Loading local repository...        [                                       ] 3% Fetch remote repository...         [=                                      ] 3% Fetch remote repository...         [=                                      ] 4% Fetch remote repository...         [=                                      ] 5% Fetch remote repository...         [==                                     ] 5% Fetch remote repository...         [==                                     ] 6% Fetch remote repository...         [==                                     ] 7% Fetch remote repository...         [==                                     ] 7% Computing updates...               [===                                    ] 8% Computing updates...               [===                                    ] 10% Computing updates...              [=======================================] 100% Computing updates...             
+
+Flutter 3.50.4 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision fd84ba6db8 (8 days ago) • 2026-12-18 15:50:26 -0800
+Engine • hash 6aa67838bbe1e919781ec2a6ce134be17d726f7e (revision 9cd60c2018) (11 days ago) • 2026-12-15 23:03:13.000Z
+Tools • Dart 3.14.4 • DevTools 2.61.0
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+  test_api 0.7.14 (0.7.16 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+4 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Resolving dependencies...
+Downloading packages...
+  material_color_utilities 0.13.0 (0.13.1 available)
+  qr 3.0.3 (4.0.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+4 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing catacombs-arena...                                    
+No issues found! (ran in 6.1s)
+00:00 +0: loading /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart
+00:00 +0: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +1: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +2: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +3: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +4: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +5: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +6: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +7: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +8: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +9: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +10: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +11: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +12: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +13: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +14: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+00:00 +15: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+conns=11 players=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] welcomes=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] errors=[null, null, null, null, null, null, null, null, null, null, null]
+00:00 +15: /home/runner/work/catacombs-arena/catacombs-arena/test/sim_test.dart: twelve players 12-player simulation holds its tick budget and snapshot size
+12p: 46 us/tick, snapshot 552 B, projectiles 3
+00:00 +16: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: twelve players over real sockets: 11 clients + host
+client 0: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+client 1: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+client 2: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+client 3: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+client 4: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+client 5: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+client 6: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+client 7: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+client 8: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+client 9: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+client 10: 16 snapshots, 2.9 KB/s in, rtt 0ms, tick 134
+00:05 +17: /home/runner/work/catacombs-arena/catacombs-arena/test/net_test.dart: a full 12-player match with bots produces kills and ends on the clock
+bot match: tick=243 shots=31 deaths=2 kills=2 winner=-1
+00:13 +18: All tests passed!
+The message received from the daemon indicates that the daemon has disappeared.
+Build request sent: Build{id=51cedc1a-4a7d-411e-9e29-c7330a2c96d7, currentDir=/home/runner/work/catacombs-arena/catacombs-arena/android}
+Attempting to read last messages from the daemon log...
+Daemon pid: 3105
+  log file: /home/runner/.gradle/daemon/9.5.0/daemon-3105.out.log
+----- Last 20 lines from daemon log file - daemon-3105.out.log -----
+2026-12-27T10:16:09.683+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon stop has been requested. Sleeping until state changes.
+2026-12-27T10:16:09.691+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=51cedc1a-4a7d-411e-9e29-c7330a2c96d7, currentDir=/home/runner/work/catacombs-arena/catacombs-arena/android}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:41463 to /127.0.0.1:56842]. Result java.lang.OutOfMemoryError: Metaspace with state StopRequested
+2026-12-27T10:16:09.691+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=51cedc1a-4a7d-411e-9e29-c7330a2c96d7, currentDir=/home/runner/work/catacombs-arena/catacombs-arena/android}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:41463 to /127.0.0.1:56842]
+2026-12-27T10:16:09.691+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2026-12-27T10:16:09.699+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Marking daemon stopped due to command completed and stop requested. The daemon is not running a build
+2026-12-27T10:16:09.702+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon has stopped.
+2026-12-27T10:16:09.703+0000 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+2026-12-27T10:16:09.703+0000 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+2026-12-27T10:16:09.703+0000 [WARN] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Unable to execute command Build{id=51cedc1a-4a7d-411e-9e29-c7330a2c96d7, currentDir=/home/runner/work/catacombs-arena/catacombs-arena/android} from socket connection from /127.0.0.1:41463 to /127.0.0.1:56842. Dispatching the failure to the daemon client
+java.lang.OutOfMemoryError: Metaspace
+2026-12-27T10:16:09.704+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 19: dispatching Failure[value=java.lang.OutOfMemoryError: Metaspace]
+2026-12-27T10:16:09.704+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [438ab085-94e8-494c-8701-ac380281641a port:41463, addresses:[localhost/127.0.0.1]]
+2026-12-27T10:16:09.704+0000 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [438ab085-94e8-494c-8701-ac380281641a port:41463, addresses:[localhost/127.0.0.1]]
+2026-12-27T10:16:09.706+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2026-12-27T10:16:09.706+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2026-12-27T10:16:09.707+0000 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2026-12-27T10:16:10.130+0000 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Address removed from registry.
+2026-12-27T10:16:10.130+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.CleanUpVirtualFileSystemAfterBuild] Cleaning virtual file system after build finished
+2026-12-27T10:16:10.130+0000 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=51cedc1a-4a7d-411e-9e29-c7330a2c96d7, currentDir=/home/runner/work/catacombs-arena/catacombs-arena/android}
+2026-12-27T10:16:10.134+0000 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 19: stopping connection----- End of the daemon log -----
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Gradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+Running Gradle task 'assembleRelease'...                          180.5s
+Gradle task assembleRelease failed with exit code 1
