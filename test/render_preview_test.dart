@@ -100,11 +100,26 @@ void main() {
   }, timeout: const Timeout(Duration(seconds: 120)));
 }
 
+/// Local dev convenience: dump to /downloads when it is writable, otherwise to
+/// a temp dir so the suite stays green on a CI runner.
+String _outDir() {
+  final downloads = Directory('/downloads');
+  if (downloads.existsSync()) {
+    try {
+      final probe = File('${downloads.path}/.probe');
+      probe.writeAsStringSync('');
+      probe.deleteSync();
+      return downloads.path;
+    } catch (_) {}
+  }
+  return Directory.systemTemp.path;
+}
+
 Future<void> _save(ui.Image image, String path) async {
   final data = await image.toByteData(format: ui.ImageByteFormat.png);
-  final file = File(path);
+  final file = File('${_outDir()}/${path.split('/').last}');
   await file.parent.create(recursive: true);
   await file.writeAsBytes(data!.buffer.asUint8List());
   // ignore: avoid_print
-  print('wrote $path (${data.lengthInBytes} bytes)');
+  print('wrote ${file.path} (${data.lengthInBytes} bytes)');
 }
