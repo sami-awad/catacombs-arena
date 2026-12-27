@@ -3,7 +3,6 @@ import 'dart:math' as math;
 import 'dart:ui' as ui;
 
 import 'package:catacombs_arena/core/level.dart';
-import 'package:catacombs_arena/core/sim.dart';
 import 'package:catacombs_arena/core/vec.dart';
 import 'package:catacombs_arena/core/weapons.dart';
 import 'package:catacombs_arena/game/art.dart';
