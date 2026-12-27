@@ -41,8 +41,9 @@ void main() {
     const h = 620.0;
     canvas.drawRect(Rect.fromLTWH(0, 0, w, h), Paint()..color = kBackdrop);
     canvas.save();
-    // Show the main hall and the hub.
-    canvas.translate(-760, -520);
+    // Same framing the game camera uses on a phone screen (zoom ~0.87).
+    canvas.scale(0.87);
+    canvas.translate(-560, -470);
     canvas.drawImage(levelImage, Offset.zero, Paint());
     for (final pick in [
       Vec2(20 * 32, 20 * 32),
@@ -95,7 +96,7 @@ void main() {
     }
     canvas.restore();
     final framePng = await recorder.endRecording().toImage(w.toInt(), h.toInt());
-    await _save(framePng, '/downloads/preview-frame.png');
+    await _save(framePng, '/downloads/preview-game.png');
   }, timeout: const Timeout(Duration(seconds: 120)));
 }
 
